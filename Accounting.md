@@ -87,4 +87,14 @@ ERP using share transfer entries if we required we explore this too.
 ### Billing and Invoicing
 Alredy talked above.
 
-### 
+### Taxes
+
+ We have to set tax rules and tax categories for automation of tax on each transtaion in form of (TDS, VAT, GST e.t.c). 
+
+For item-wise taxation, you can create item tax templates. This is useful if some of your items have different tax rates from the standard tax rate, as it lets you assign modified tax rates to specific items (or group of items). Then, when transactions are made with these items, the custom tax rate overrides the standard tax rate.
+
+### Returns and Credit
+
+When allocating credit to a customer, So, that we can provide goods or servised without clearing upfront money.
+We can also set credit limit.
+
